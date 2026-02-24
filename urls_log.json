@@ -1,0 +1,26 @@
+[
+    {
+        "timestamp": "2026-02-24 08:18:05",
+        "url": "https://www.google.com",
+        "risk": "Low Risk",
+        "reasons": []
+    },
+    {
+        "timestamp": "2026-02-24 08:18:07",
+        "url": "https://www.google.com",
+        "risk": "Low Risk",
+        "reasons": []
+    },
+    {
+        "timestamp": "2026-02-24 08:18:40",
+        "url": "https://www.google.com",
+        "risk": "Low Risk",
+        "reasons": []
+    },
+    {
+        "timestamp": "2026-02-24 08:19:27",
+        "url": "https://www.google.com",
+        "risk": "Low Risk",
+        "reasons": []
+    }
+]
